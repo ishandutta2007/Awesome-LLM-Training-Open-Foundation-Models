@@ -1,6 +1,16 @@
-# Awesome-LLM-Training-Open-Foundation-Models
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome LLM Training & Open Foundation Models Banner" width="100%" />
+</p>
 
-## Top LLM Training & Open Foundation Models Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-LLM-Training-Open-Foundation-Models
+
+## 🌟 Top LLM Training & Open Foundation Models Ecosystem
 
 
 
@@ -40,67 +50,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The global AI & LLM training infrastructure and foundation model tooling market is estimated at **$40B–$65B+ annually** (spanning cloud GPU compute, managed fine-tuning/inference APIs, and MLOps platforms) and is growing rapidly as enterprises shift toward custom post-training and open-weight models. The sector is **moderately concentrated at the hyperscaler/compute layer** (dominated by NVIDIA, Databricks, and major AI clouds) while remaining **highly fragmented at the developer tooling, fine-tuning, and alignment layer**, where specialized SaaS platforms and open-source frameworks compete on speed, cost efficiency, and ecosystem lock-in.
 
+## ☁️ SaaS/Hosted Platforms
 
-- **[Hugging Face (AutoTrain & Hub)](https://huggingface.co)**  
-
-  Collaborative AI platform hosting open-weight foundation models, datasets, and managed AutoTrain / Inference Endpoints for no-code and code-first fine-tuning.
-
-
-
-- **[Together AI](https://together.ai)**  
-
-  Dedicated AI cloud offering distributed pre-training, full fine-tuning, LoRA adaptation, and high-throughput inference for open-weight foundation models.
-
-
-
-- **[Fireworks AI](https://fireworks.ai)**  
-
-  Fast generative AI platform providing supervised fine-tuning, reinforcement fine-tuning, and low-latency FireAttention deployment for open models.
-
-
-
-- **[Anyscale](https://anyscale.com)**  
-
-  Managed Ray platform built by the creators of Ray for scaling distributed LLM pre-training, post-training RL, and batch inference across multi-node GPU clusters.
-
-
-
-- **[Modal](https://modal.com)**  
-
-  Serverless cloud compute platform allowing Python engineers to spin up multi-GPU (H100/B200) fine-tuning jobs, Axolotl/Unsloth runs, and training pipelines in seconds.
-
-
-
-- **[Replicate](https://replicate.com)**  
-
-  Cloud API platform enabling developers to fine-tune and deploy open-source language, vision, and audio models via Cog containers with pay-per-second billing.
-
-
-
-- **[Weights & Biases (W&B Training & Weave)](https://wandb.ai)**  
-
-  MLOps experiment tracking, hyperparameter sweep, and model registry platform engineered for monitoring multi-node LLM loss curves, GPU utilization, and checkpoints.
-
-
-
-- **[MosaicML (Databricks AI Model Training)](https://databricks.com)**  
-
-  Enterprise foundation model training platform enabling organizations to pre-train and fine-tune custom LLMs on proprietary data with Unity Catalog governance.
-
-
-
-- **[Predibase](https://predibase.com)**  
-
-  Managed fine-tuning and serving platform built on Ludwig and LoRAX allowing teams to train and serve hundreds of task-specific LoRA adapters on shared GPUs.
-
-
-
-- **[Lamini](https://lamini.ai)**  
-
-  Enterprise LLM platform specializing in memory-tuning and domain-specific model customization for high-accuracy factual recall on private data.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| --- | --- | --- | --- | --- |
+| **[MosaicML (Databricks AI Model Training)](https://databricks.com)** | Enterprise foundation model training platform enabling organizations to pre-train and fine-tune custom LLMs on proprietary data with Unity Catalog governance. | From $0.07/DBU (plus cloud VM costs) | 14-day free trial (cloud VM costs apply); Community Edition free forever with micro-clusters | ~$230B+ valuation (Databricks; $7B–$8B ARR; MosaicML acquired for $1.3B) |
+| **[Fireworks AI](https://fireworks.ai)** | Fast generative AI platform providing supervised fine-tuning, reinforcement fine-tuning, and low-latency FireAttention deployment for open models. | From $0.05 / 1M input tokens (serverless); ~$0.50 / 1M tokens (LoRA SFT) | No permanent free tier; limited introductory trial credits on signup before prepaid/pay-as-you-go billing | ~$17.5B–$32B valuation ($1B+ ARR) |
+| **[Modal](https://modal.com)** | Serverless cloud compute platform allowing Python engineers to spin up multi-GPU (H100/B200) fine-tuning jobs, Axolotl/Unsloth runs, and training pipelines in seconds. | Starter at $0/mo + compute; Team from $250/mo ($100/mo credits included) | Free forever Starter plan: $30/mo compute credits, 3 seats, 250 containers, 10 concurrent GPUs | ~$15.75B valuation ($1B ARR) |
+| **[Hugging Face (AutoTrain & Hub)](https://huggingface.co)** | Collaborative AI platform hosting open-weight foundation models, datasets, and managed AutoTrain / Inference Endpoints for no-code and code-first fine-tuning. | Pro from $9/mo; Team from $20/user/mo | Free forever Hub plan: unlimited public models/datasets/Spaces, standard rate limits & community ZeroGPU queue | ~$4.5B–$12.9B valuation (~$150M ARR) |
+| **[Together AI](https://together.ai)** | Dedicated AI cloud offering distributed pre-training, full fine-tuning, LoRA adaptation, and high-throughput inference for open-weight foundation models. | Fine-tuning from ~$0.48 / 1M tokens ($4.00 min/job); H100 from ~$3.99/hr | No permanent free tier; startup credit program ($15K–$50K+ credits) & limited signup trial balance | ~$8.3B valuation ($1B+ ARR) |
+| **[Weights & Biases (W&B Training & Weave)](https://wandb.ai)** | MLOps experiment tracking, hyperparameter sweep, and model registry platform engineered for monitoring multi-node LLM loss curves, GPU utilization, and checkpoints. | Pro from $60/mo (up to 10 seats, 100 GB storage) | Free forever Personal/Academic plan: up to 5 seats, 5 GB/mo storage, 1 GB/mo Weave ingestion (<50 employees) | ~$1.7B acquisition by CoreWeave ($1.25B prior VC valuation) |
+| **[Anyscale](https://anyscale.com)** | Managed Ray platform built by the creators of Ray for scaling distributed LLM pre-training, post-training RL, and batch inference across multi-node GPU clusters. | From ~$0.0135/hr (CPU) & ~$0.5682/hr (T4 GPU) | $100 in starting trial credits for new users (up to $20,000 via startup grants) | ~$1.65B acquisition by Nscale (~$100M ARR) |
+| **[Replicate](https://replicate.com)** | Cloud API platform enabling developers to fine-tune and deploy open-source language, vision, and audio models via Cog containers with pay-per-second billing. | From $0.000025/sec (CPU) & $0.000225/sec (T4 GPU) | No permanent free tier; limited free test runs on select public models before requiring a credit card | Acquired by Cloudflare (private standalone ARR/valuation) |
+| **[Predibase](https://predibase.com)** | Managed fine-tuning and serving platform built on Ludwig and LoRAX allowing teams to train and serve hundreds of task-specific LoRA adapters on shared GPUs. | Token-based serverless & GPU-hour clusters (AWS Marketplace / custom enterprise quote) | 14-day (2-week) free trial with trial GPU credits for LoRA fine-tuning & serving | ~$100M–$250M valuation (acquired by Rubrik; ~$4.3M est. ARR) |
+| **[Lamini](https://lamini.ai)** | Enterprise LLM platform specializing in memory-tuning and domain-specific model customization for high-accuracy factual recall on private data. | Lamini Pro from $99/mo (hosted inference & core tools) | $300 in free developer trial credits for APIs, memory tuning, and evaluation | ~$100M–$250M valuation (~$770K est. ARR) |
 
 
 
